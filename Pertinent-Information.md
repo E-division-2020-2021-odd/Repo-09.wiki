@@ -28,7 +28,12 @@ being attached to an oxygen tank to provide air to the patient, often called "ro
 U.S. Supplemental oxygen increases the partial pressure of oxygen inhaled, helping to increase
 perfusion in the patient.
 62
-Narayana Nursing Journal Love for Care
+
+
+
+
+
+
 PARTS OF AMBU BAG
 Sizes:
 Adult------1600 ml, Child-------500 ml, Infant-------500
