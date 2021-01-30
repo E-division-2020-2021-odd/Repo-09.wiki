@@ -31,7 +31,7 @@ perfusion in the patient.
 
 
 
-
+![](https://github.com/E-division-2020-2021-odd/Repo-09/blob/main/ambu%20bag%20image.jpg?raw=true)
 
 
 PARTS OF AMBU BAG
