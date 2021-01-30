@@ -13,3 +13,8 @@
 ## Function Tree
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-09/blob/main/new%20tree.jpg?raw=true)
+
+## Function clustering 
+
+
+![](https://github.com/E-division-2020-2021-odd/Repo-09/blob/main/tree%20cluster.jpg?raw=true)
