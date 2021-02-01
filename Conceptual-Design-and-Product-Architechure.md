@@ -55,3 +55,23 @@ Morphological Chart
 
 ### Design 4
 
+
+
+
+
+
+
+PUGH CHART
+|Objectives|Weightage|Design Idea1|Design Idea2|Design Idea3|Design Idea4|
+|----------|---------|------------|------------|------------|------------|
+|SAFETY|
+|EASE OF USE|
+|PORTABILITY|
+|USE OF STANDARD PARTS|
+|COST|
+|+SCORE|
+|-SCORE|
+|TOTAL|
+
+THE BEST CONCEPT SELECTED IS 
+
