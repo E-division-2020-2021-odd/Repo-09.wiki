@@ -75,3 +75,40 @@ PUGH CHART
 
 THE BEST CONCEPT SELECTED IS 
 
+
+Justifications:
+|Design Idea No|Objective|Score given|Justification|
+|--------------|---------|-----------|-------------|
+||Safety|
+|  |Ease of use|
+|1  |Portability|
+|  |Use of standard parts|
+|  |Cost|
+
+|Design Idea No|Objective|Score given|Justification|
+|--------------|---------|-----------|-------------|
+||Safety|
+|  |Ease of use|
+|2  |Portability|
+|  |Use of standard parts|
+|  |Cost|
+
+|Design Idea No|Objective|Score given|Justification|
+|--------------|---------|-----------|-------------|
+||Safety|
+|  |Ease of use|
+|3  |Portability|
+|  |Use of standard parts|
+|  |Cost|
+
+
+|Design Idea No|Objective|Score given|Justification|
+|--------------|---------|-----------|-------------|
+||Safety|
+|  |Ease of use|
+|4 |portability|
+|  |Use of standard parts|
+|  |Cost|
+
+
+
