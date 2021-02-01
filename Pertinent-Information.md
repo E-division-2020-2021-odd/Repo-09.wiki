@@ -29,11 +29,6 @@ U.S. Supplemental oxygen increases the partial pressure of oxygen inhaled, helpi
 perfusion in the patient.
 62
 
-
-
-![](https://github.com/E-division-2020-2021-odd/Repo-09/blob/main/ambu%20bag%20image.jpg?raw=true)
-
-
 PARTS OF AMBU BAG
 Sizes:
 Adult------1600 ml, Child-------500 ml, Infant-------500
