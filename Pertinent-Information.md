@@ -29,6 +29,12 @@ U.S. Supplemental oxygen increases the partial pressure of oxygen inhaled, helpi
 perfusion in the patient.
 62
 
+
+
+![](https://techcrunch.com/wp-content/uploads/2020/03/89973450_10221554652566379_281627834596720640_o.jpg?w=730&crop=1)
+reference
+https://techcrunch.com/wp-content/uploads/2020/03/89973450_10221554652566379_281627834596720640_o.jpg?w=730&crop=1
+
 PARTS OF AMBU BAG
 Sizes:
 Adult------1600 ml, Child-------500 ml, Infant-------500
@@ -63,6 +69,12 @@ to deliver prescribed breaths per minute.
 Remove resuscitation bag from tracheostomy tube.
 Wash hands.
 Document procedure in Healthmaster and in Easy Trace, if applicable.
+
+
+![](https://www.aedsuperstore.com/resources/wp-content/uploads/sites/4/2018/05/BVM.jpg)
+reference
+https://www.aedsuperstore.com/resources/wp-content/uploads/sites/4/2018/05/BVM.jpg
+
 ## INSTRUCTIONS
 Try to find a way to make the patient breathe if he is not breathing. Use the Ambu Bag if he still
 does not breathe.
