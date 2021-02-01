@@ -1,1 +1,6 @@
-Welcome to the Repo-09 wiki!
+|Sl.no|Name of the student|roll no|
+|-----|-------------------|-------|
+|01|Jagadishgowda Toolageri|520|
+|02|Navaneet Thorwat|522|
+|03|Abhishek Shirokar|525|
+|04|Darshan Malekar|531|
