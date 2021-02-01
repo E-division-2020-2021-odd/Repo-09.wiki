@@ -25,8 +25,12 @@ Morphological Chart
 |1|Squeeze/and release of ambu bag|DC motor|Stepper motor|Servo motor|
 |2|Mechanism of squeezing the ambu bag|Lever mechanism|Linear screw driven acuator|Slider crank mechanism|Gear rack pinion mechanism|
 |3|Pressure sensing|potentiometer pressure sensor|Inductive pressure sensor|Capacitive pressure sensor|Plezoelectrical pressure sensor|
-|3|Excess pressure alaram|LED|Buzzer|Viberation motor|Phone|
-|4|Battery level indicator|LED|Display|Seven segment display|Phone|
+|4|Excess pressure alaram|LED|Buzzer|Viberation motor|Phone|
+|5|Battery level indicator|LED|Display|Seven segment display|Phone|
+|6|Low Battery alarm|LED|Buzzer|Vibration motar|Phone|
+|7|pumping the adjustment|potentiometer|keypad|switch|
+|8|Display rate of breaths|LED display|Blinking led|Seven segment display|phone| 
+
 
 
 
