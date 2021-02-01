@@ -66,4 +66,4 @@ Design automated ambu bag within 6000 of cost.The material to use should be of n
 The machine should be automated,it should have display and the pressure should be adjustable.It should indicate that process has been completed to the user.
 
 ## Final problem defination 
-Design a automated ambu bag which should be portable,hyginic and the machine should be user friendly design of machine should be within 6000 of cost.The material to be used of non toxic material and should be of non toxic material and should be squeezed within 1-3 seconds and it can be used of the age group of 18-25.It should be automated ,have dispaly and the pressure should indicate that process has been completed.
+Design a automated ambu bag which should be portable,hyginic and the machine should be user friendly design of machine should be within 6000 of cost.The material should be non toxic material and should be squeezed within 1-3 seconds and It can be used of the age group of 18-25.It should be automated ,have dispaly and the pressure should indicate that process has been completed.
