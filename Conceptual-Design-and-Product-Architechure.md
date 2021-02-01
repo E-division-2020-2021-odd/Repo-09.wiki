@@ -52,3 +52,7 @@ Morphological Chart
 
 ### Design 3
 ![](https://github.com/jagadishgouda/dummy-repo/blob/main/Github%203.jpg?raw=true)
+
+Design 4
+
+![](https://github.com/jagadishgouda/dummy-repo/blob/main/Github%204.jpg?raw=true)
