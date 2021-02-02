@@ -40,7 +40,8 @@ Morphological Chart
 
 # Conceptual Design
 
-### Design 1
+### Design 1     
+![](https://github.com/navaneetthorwat10/dummy-repo/blob/main/abhi%20concept.jpeg?raw=true)
 
 
 
