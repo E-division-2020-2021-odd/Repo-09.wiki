@@ -53,6 +53,7 @@ Morphological Chart
 
 
 ### Design 3
+![](https://github.com/navaneetthorwat10/dummy-repo/blob/main/navaneet%20concept.jpeg?raw=true)
 
 
 ### Design 4
