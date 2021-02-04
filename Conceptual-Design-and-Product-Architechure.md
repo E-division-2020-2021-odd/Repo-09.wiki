@@ -20,11 +20,11 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-09/blob/main/tree%20cluster.jpg?raw=true)
 
 
-## Identifing sub Fuctions
-1.Display system
-2.Aujustement
-3.Automatic Squeezing
-4.casing
+## Identifing sub Fuctions:
+1. Display system
+2. Aujustement
+3. Automatic Squeezing
+4. casing
 
 
 
