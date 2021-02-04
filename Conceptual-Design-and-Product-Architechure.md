@@ -78,10 +78,10 @@ Morphological Chart
 PUGH CHART
 |Objectives|Weightage|Design Idea1|Design Idea2|Design Idea3|Design Idea4|
 |----------|---------|------------|------------|------------|------------|
-|SAFETY|
-|EASE OF USE|
-|PORTABILITY|
-|USE OF STANDARD PARTS|
+|SAFETY|9
+|EASE OF USE|8
+|PORTABILITY|7
+|USE OF STANDARD PARTS|3
 |COST|
 |+SCORE|
 |-SCORE|
