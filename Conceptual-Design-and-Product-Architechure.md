@@ -82,7 +82,7 @@ PUGH CHART
 |EASE OF USE|8
 |PORTABILITY|7
 |USE OF STANDARD PARTS|3
-|COST|
+|Hygeine|10
 |+SCORE|
 |-SCORE|
 |TOTAL|
@@ -97,7 +97,7 @@ Justifications:
 |  |Ease of use|
 |1  |Portability|
 |  |Use of standard parts|
-|  |Cost|
+|  |Hygiene|
 
 |Design Idea No|Objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
@@ -105,7 +105,7 @@ Justifications:
 |  |Ease of use|
 |2  |Portability|
 |  |Use of standard parts|
-|  |Cost|
+| |Hygiene|
 
 |Design Idea No|Objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
@@ -113,7 +113,7 @@ Justifications:
 |  |Ease of use|
 |3  |Portability|
 |  |Use of standard parts|
-|  |Cost|
+| |Hygiene|
 
 
 |Design Idea No|Objective|Score given|Justification|
