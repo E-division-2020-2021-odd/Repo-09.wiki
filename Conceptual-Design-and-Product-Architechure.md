@@ -60,7 +60,7 @@ Morphological Chart
 
 
 
-
+![](https://github.com/jagadishgouda/dummy-repo/blob/main/github%205.jpg?raw=true)
 
 
 
