@@ -62,7 +62,7 @@ Morphological Chart
 
 ![](https://github.com/jagadishgouda/dummy-repo/blob/main/github%205.jpg?raw=true)
 
-
+![](https://github.com/jagadishgouda/dummy-repo/blob/main/Github%203.jpg?raw=true)
 
 PUGH CHART
 |Objectives|Weightage|Design Idea1|Design Idea2|Design Idea3|Design Idea4|
