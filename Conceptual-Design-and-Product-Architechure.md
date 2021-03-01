@@ -58,8 +58,7 @@ Morphological Chart
 
 
 ### Design 2 
-![](https://github.com/navaneetthorwat10/dummy-repo/blob/main/darshan%20concept.jpeg?raw=true)
-
+![](https://github.com/jagadishgouda/dummy-repo/blob/main/desing.jpg?raw=true)
 
 
 
