@@ -22,7 +22,6 @@
 
 ## Identifing sub Fuctions:
 1. Display system
-2. Aujustement
 3. Automatic Squeezing
 4. casing
 
